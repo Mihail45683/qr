@@ -74,7 +74,10 @@
 <body>
 
     <h1>Генератор QR-кодов в PDF</h1>
-    <textarea id="text-input" placeholder="Введите текст или URL (каждый в новой строке)" rows="5" cols="30"></textarea>
+
+<button type="button" id="addTextBtn">Добавить cart</button>
+
+    <textarea id="text-input" id="myTextarea" placeholder="Введите текст или URL (каждый в новой строке)" rows="5" cols="30"></textarea>
     <br>
     <button id="generate-btn">Сгенерировать QR-коды</button>
     <button id="save-pdf-btn">Сохранить в PDF</button>
@@ -83,7 +86,12 @@
     <script>
 
 
+const textarea = document.getElementById('myTextarea');
+  const button = document.getElementById('addTextBtn');
 
+  button.addEventListener('click', () => {
+    textarea.value += 'CART-';
+  });
 
 
 
